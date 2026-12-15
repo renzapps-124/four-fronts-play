@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Four Fronts" width="640"></p>
+
 # Four Fronts
 
 A twin-stick 3D shooter: fight across the jungle, desert and harbour to the volcano fortress, and beat the Razzinator.
