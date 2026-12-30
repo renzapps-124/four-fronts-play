@@ -8,11 +8,11 @@ A twin-stick 3D shooter in two stages. Fight across the jungle, desert and harbo
 
 ### Android
 
-Download `FourFronts-1.3.0.apk` from **[Releases](../../releases/latest)** and open it on your phone. Allow installs from that app, then tap Install (tap "Install anyway" if Play Protect warns). Needs a 64-bit phone with Android 8 or newer. If you already have an older version, this installs over it.
+Download `FourFronts-1.4.0.apk` from **[Releases](../../releases/latest)** and open it on your phone. Allow installs from that app, then tap Install (tap "Install anyway" if Play Protect warns). Needs a 64-bit phone with Android 8 or newer. If you already have an older version, this installs over it.
 
 ### Windows
 
-Download `FourFronts-Windows-1.3.0.zip` from **[Releases](../../releases/latest)**, unzip it and run `FourFronts.exe` in the FourFronts folder (if SmartScreen warns, choose More info → Run anyway).
+Download `FourFronts-Windows-1.4.0.zip` from **[Releases](../../releases/latest)**, unzip it and run `FourFronts.exe` in the FourFronts folder (if SmartScreen warns, choose More info → Run anyway).
 
 ### iPhone, iPad and any browser
 
